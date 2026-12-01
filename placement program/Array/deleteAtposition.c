@@ -3,7 +3,7 @@
 void main(){
     int n,pos;
 
-    printf("Enter number of elements: ");\
+    printf("Enter number of elements: ");
     scanf("%d",&n);
 
     int arr[n];

@@ -4,32 +4,25 @@
 // Output: true 
 // Explanation: You could modify the first 4 to 1 to get a non-decreasing array.
 #include<stdio.h>
-int main(){
-    int n,flag=1;
-    printf("Enter the n: ");
+void main(){
+    int n,count=0;
+    printf("enter size: ");
     scanf("%d",&n);
-
     int a[n];
-    for(int i=0;i<n;i++){
-        printf("Enter the Element %d:",i+1);
+    for(int i=0;i<=n-1;i++){
+        printf("enter element: ");
         scanf("%d",&a[i]);
     }
-    for(int i=1;i<n;i++){
-        if(a[i-1]<=a[i] && a[i+1]>=a[i]){
-            // printf("True");
-        }
-        else if(a[i-1]>a[i] && a[i+1]>=a[i]){
-            a[i-1]=a[i]-1;
-            // printf("True");
-        }
-        else{
-            flag=0;//printf("False");
+    for(int i=0;i<=n-2;i++){
+        if(a[i]>a[i+1]){
+            count++;
         }
     }
-    if(flag==1){
-        printf("True");
+
+    if(count==1||count==0){
+        printf("true"); 
     }
     else{
-        printf("False");
+        printf("false");
     }
 }
