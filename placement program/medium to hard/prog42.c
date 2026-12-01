@@ -5,7 +5,7 @@
 
 #include <stdio.h>
 
-int main(void) {
+int main() {
     long n;
     printf("Enter the position: ");
     scanf("%ld", &n);
